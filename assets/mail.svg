@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="title">
+<title id="title">Email</title>
+<defs><clipPath id="bounds"><rect width="24" height="24" rx="0"/></clipPath></defs>
+<style>.small{display:none}
+@media(max-width:580px){.small{display:inline}.wide{display:none}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#bounds)"><rect x="2" y="4.5" width="20" height="15" fill="none" stroke="#ff6233" rx="3" stroke-width="2.2"/>
+<path fill="none" d="M3 6L12 13L21 6" stroke="#ff6233" stroke-width="2.2" /></g>
+</svg>

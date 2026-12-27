@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 24" width="32" height="24" role="img" aria-labelledby="title">
+<title id="title"></title>
+<defs><clipPath id="bounds"><rect width="32" height="24" rx="0"/></clipPath></defs>
+<style>.small{display:none}
+@media(max-width:580px){.small{display:inline}.wide{display:none}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#bounds)"><path fill="#ff6233" d="M0 22L10 2H16L6 22ZM9 22L19 2H25L15 22ZM18 22L28 2H32L22 22Z" /></g>
+</svg>
