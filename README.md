@@ -34,7 +34,7 @@
 <h3><img src="./assets/mark.svg" width="23" alt=""> &nbsp;GitHub activity</h3>
 
 <p align="center">
-  <a href="https://github.com/Muhammad-Waleed381?tab=overview#js-contribution-activity-description"><img src="./assets/activity.svg" width="100%" alt="Weekly GitHub contributions from 28 December 2025 through 1 January 2027. Each peak represents a week, with 2,801 contributions in total."></a>
+  <a href="https://github.com/Muhammad-Waleed381?tab=overview#js-contribution-activity-description"><img src="./assets/activity.svg" width="100%" alt="Weekly GitHub contributions from 28 December 2025 through 2 January 2027. Each peak represents a week, with 2,801 contributions in total."></a>
 </p>
 
 <p align="center">
